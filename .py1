@@ -2,4 +2,4 @@ num=8
 print("table of 8")
 for i in range(1,11):
     mul=num*i
-    print(" 17 X %d = %d"%(i,mul))
+    print(" 8 X %d = %d"%(i,mul))
